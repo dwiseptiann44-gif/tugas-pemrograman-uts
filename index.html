@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dwi Shoes</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- My Style -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body id="home">
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="#home" class="navbar-logo">Dwi <span>Shoes</span>.</a>
+
+    <div class="navbar-nav">
+      <a href="#home">Home</a>
+      <a href="#about">Tentang Kami</a>
+      <a href="#menu">New Arrival</a>
+      <a href="#products">Produk</a>
+      <a href="#contact">Kontak</a>
+    </div>
+
+    <div class="navbar-extra">
+      <a href="#" id="search-button"><i data-feather="search"></i></a>
+
+      <!-- shopping cart icon + counter -->
+      <a href="#" id="shopping-cart-button" class="cart-icon">
+        <i data-feather="shopping-cart"></i>
+        <span id="cart-count">0</span>
+      </a>
+
+      <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+    </div>
+  </nav>
+
+  <!-- SHOPPING CART SIDEBAR -->
+  <aside class="shopping-cart" id="shopping-cart">
+    <div class="cart-header">
+      <h3>Keranjang Belanja</h3>
+      <button id="close-cart" aria-label="Tutup keranjang">&times;</button>
+    </div>
+
+    <div class="cart-items">
+      <!-- item keranjang diisi lewat JS -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total">Total: <span id="cart-total">IDR 0</span></div>
+      <button id="checkout-btn" class="btn">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Search Form -->
+  <div class="search-form">
+    <input type="search" id="search-box" placeholder="search here..." />
+    <label for="search-box"><i data-feather="search"></i></label>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="mask-container">
+      <main class="content">
+        <h1>Gaya Itu Dimulai <span>Dari Langkahmu</span></h1>
+        <p>produk kami</p>
+      </main>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2><span>Tentang</span> Kami</h2>
+
+    <div class="row">
+      <div class="about-img">
+        <img src="img/about.jpg" alt="Tentang Kami" />
+      </div>
+
+      <div class="content">
+        <h3>Kenapa memilih Adidas?</h3>
+        <p>
+          Adidas dikenal sebagai salah satu brand sepatu terbaik di dunia
+          dengan kualitas material premium, desain yang nyaman, dan teknologi
+          modern. Produk Adidas dibuat untuk memberikan kenyamanan maksimal
+          saat digunakan sehari-hari maupun berolahraga.
+        </p>
+        <p>
+          Setiap seri Adidas memiliki ciri khas berbeda, mulai dari tampilan
+          kasual, sport, hingga gaya streetwear yang modern. Dengan desain
+          yang timeless, sepatu Adidas cocok dipadukan dengan berbagai outfit
+          dan selalu terlihat stylish kapan pun digunakan.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- New Arrival -->
+  <section id="menu" class="menu">
+    <h2><span>New</span> Arrival</h2>
+    <p>
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Expedita,
+      repellendus numquam quam tempora voluptatum.
+    </p>
+
+    <div class="row">
+      <div class="menu-card">
+        <img src="img/GT manchester.jpeg" alt="manchester" class="menu-card-img" />
+        <h3 class="menu-card-title">- manchester -</h3>
+        <p class="menu-card-price">IDR 1.700K</p>
+      </div>
+      <div class="menu-card">
+        <img src="img/munchen deep blue.jpeg" alt="Munchen" class="menu-card-img" />
+        <h3 class="menu-card-title">- Munchen Deep Blue -</h3>
+        <p class="menu-card-price">IDR 1.800K</p>
+      </div>
+      <div class="menu-card">
+        <img src="img/superstar.jpg" alt="Superstar" class="menu-card-img" />
+        <h3 class="menu-card-title">- Superstar -</h3>
+        <p class="menu-card-price">IDR 800K</p>
+      </div>
+      <div class="menu-card">
+        <img src="img/sumatra.jpg" alt="Sumatra" class="menu-card-img" />
+        <h3 class="menu-card-title">- Sumatra -</h3>
+        <p class="menu-card-price">IDR 3.000K</p>
+      </div>
+      <div class="menu-card">
+        <img src="img/spezial.jpg" alt="Spezial" class="menu-card-img" />
+        <h3 class="menu-card-title">- Spezial -</h3>
+        <p class="menu-card-price">IDR 2.500K</p>
+      </div>
+      <div class="menu-card">
+        <img src="img/warzawa.jpeg" alt="Warzawa" class="menu-card-img" />
+        <h3 class="menu-card-title">- Warzawa -</h3>
+        <p class="menu-card-price">IDR 2.500K</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="products">
+    <h2>Produk Unggulan Kami</h2>
+    <p>Pilihan terbaik untuk gaya kamu.</p>
+
+    <div class="product-container">
+      <!-- PRODUCT 1 -->
+      <article class="product-card">
+        <div class="product-image">
+          <img src="img/menu/bali.jpeg" alt="bali" />
+        </div>
+        <h3 class="product-name">Adidas bali</h3>
+        <p class="price">IDR 2.500K</p>
+
+        <button
+          class="add-to-cart"
+          data-id="1"
+          data-name="Adidas bali"
+          data-price="2500000"
+          data-img="img/menu/bali.jpeg"
+        >
+          <i data-feather="shopping-cart"></i> Tambah
+        </button>
+      </article>
+
+      <!-- PRODUCT 2 -->
+      <article class="product-card">
+        <div class="product-image">
+          <img src="img/menu/campus.jpeg" alt="adidas campus" />
+        </div>
+        <h3 class="product-name">adidas campus</h3>
+        <p class="price">IDR 1.400K</p>
+
+        <button
+          class="add-to-cart"
+          data-id="2"
+          data-name="adidas campus"
+          data-price="1400000"
+          data-img="img/menu/campus.jpeg"
+        >
+          <i data-feather="shopping-cart"></i> Tambah
+        </button>
+      </article>
+
+      <!-- PRODUCT 3 -->
+      <article class="product-card">
+        <div class="product-image">
+          <img src="img/menu/gazelle.jpg" alt="adidas gazelle" />
+        </div>
+        <h3 class="product-name">adidas gazelle</h3>
+        <p class="price">IDR 2.600K</p>
+
+        <button
+          class="add-to-cart"
+          data-id="3"
+          data-name="adidas gazelle"
+          data-price="2600000"
+          data-img="img/menu/gazelle.jpg"
+        >
+          <i data-feather="shopping-cart"></i> Tambah
+        </button>
+      </article>
+
+      <!-- PRODUCT 4 -->
+      <article class="product-card">
+        <div class="product-image">
+          <img src="img/menu/samba.jpeg" alt="adidas samba" />
+        </div>
+        <h3 class="product-name">adidas samba</h3>
+        <p class="price">IDR 2.500K</p>
+
+        <button
+          class="add-to-cart"
+          data-id="4"
+          data-name="adidas samba"
+          data-price="2500000"
+          data-img="img/menu/samba.jpeg"
+        >
+          <i data-feather="shopping-cart"></i> Tambah
+        </button>
+      </article>
+
+      <!-- PRODUCT 5 -->
+      <article class="product-card">
+        <div class="product-image">
+          <img src="img/menu/spezial.jpg" alt="Adidas spezial" />
+        </div>
+        <h3 class="product-name">Adidas spezial</h3>
+        <p class="price">IDR 1.700K</p>
+
+        <button
+          class="add-to-cart"
+          data-id="5"
+          data-name="Adidas Spezial"
+          data-price="1700000"
+          data-img="img/menu/spezial.jpg"
+        >
+          <i data-feather="shopping-cart"></i> Tambah
+        </button>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2><span>Kontak</span> Kami</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis, provident.</p>
+
+    <div class="contact-row">
+      <!-- MAP -->
+      <div class="map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4781.26868975756!2d109.1049898258045!3d-6.868958867208622!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6fb9e2805c1c1b%3A0xe3e61e1ae59106ff!2sPoliteknik%20Harapan%20Bersama%20Tegal!5e1!3m2!1sid!2sid!4v1761788760673!5m2!1sid!2sid"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+
+      <!-- FORM -->
+      <form class="contact-form">
+        <div class="input-group">
+          <i data-feather="user"></i>
+          <input type="text" placeholder="nama" />
+        </div>
+
+        <div class="input-group">
+          <i data-feather="mail"></i>
+          <input type="text" placeholder="email" />
+        </div>
+
+        <div class="input-group">
+          <i data-feather="phone"></i>
+          <input type="text" placeholder="no hp" />
+        </div>
+
+        <button type="submit" class="btn">kirim pesan</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="socials">
+      <a href="#"><i data-feather="instagram"></i></a>
+      <a href="#"><i data-feather="twitter"></i></a>
+      <a href="#"><i data-feather="facebook"></i></a>
+    </div>
+
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#about">Tentang Kami</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Kontak</a>
+    </div>
+
+    <div class="credit">
+      <p>Created by <a href="">pemrograman web</a>. | &copy; 2025.</p>
+    </div>
+  </footer>
+
+  <!-- Modal (kalau mau dipakai, boleh dibiarkan) -->
+  <div class="modal" id="item-detail-modal">
+    <div class="modal-container">
+      <a href="#" class="close-icon"><i data-feather="x"></i></a>
+      <div class="modal-content">
+        <img src="img/products/1.jpg" alt="Product 1" />
+        <div class="product-content">
+          <h3>Product 1</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Provident, tenetur cupiditate facilis obcaecati
+            ullam maiores minima quos perspiciatis similique itaque, esse rerum eius repellendus voluptatibus!
+          </p>
+          <div class="product-stars">
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star"></i>
+          </div>
+          <div class="product-price">IDR 2.500K <span>IDR 1.700K</span></div>
+          <a href="#"><i data-feather="shopping-cart"></i> <span>add to cart</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATHER ICONS -->
+  <script>
+    feather.replace();
+  </script>
+
+  <!-- SCRIPT UTAMA -->
+  <script src="js/script.js"></script>
+</body>
+</html>
